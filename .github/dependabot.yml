@@ -12,6 +12,8 @@ updates:
       timezone: 'Europe/Berlin'
       cronjob: '10 2 16 * *'
     open-pull-requests-limit: 15
+    assignees:
+      - 'klein0r'
     groups:
       github-actions:
         patterns:
